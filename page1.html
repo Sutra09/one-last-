@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Her Beauty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <img src="assets/images/chibi1.svg" class="chibi">
+  <h2>Her Beauty</h2>
+  <p>Hello <span class="name" id="nm"></span>,</p>
+  <p>You are genuinely so beautiful, inside and out. Even on days you say you look bad, you still look adorable.</p>
+  <a href='page2.html'><button>Next ➜</button></a>
+  
+</div>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("nm").innerText = localStorage.getItem("hername") || "Friend";
+</script>
+</body>
+</html>

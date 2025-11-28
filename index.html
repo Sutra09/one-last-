@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Just For You 💖</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Just For You 💖</h1>
+  <p>Enter your name to begin this cute little journey:</p>
+  <input id="fname" placeholder="Your name here...">
+  <br>
+  <button onclick="go()">Start</button>
+  <p class="small">Music will start automatically and keep playing as you go through the pages.</p>
+</div>
+
+<audio id="bgm" autoplay loop muted playsinline>
+  <source src="assets/audio/music.mp3">
+</audio>
+
+<script src="assets/js/main.js"></script>
+<script>
+setTimeout(()=>{
+  const bgm=document.getElementById("bgm");
+  bgm.muted=false;
+  bgm.play().catch(()=>{});
+},800);
+
+function go(){
+  const name=document.getElementById("fname").value.trim();
+  if(!name){ alert("Please enter a name 🩷"); return; }
+  localStorage.setItem("hername",name);
+  window.location.href="page1.html";
+}
+</script>
+</body>
+</html>

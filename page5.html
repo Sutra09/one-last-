@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Her Caring Heart</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <img src="assets/images/chibi5.svg" class="chibi">
+  <h2>Her Caring Heart</h2>
+  <p>Hello <span class="name" id="nm"></span>,</p>
+  <p>You care so deeply. You show up, you listen, you stay. Your heart is one of my favourite things about you.</p>
+  <a href='page6.html'><button>Next ➜</button></a>
+  
+</div>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("nm").innerText = localStorage.getItem("hername") || "Friend";
+</script>
+</body>
+</html>

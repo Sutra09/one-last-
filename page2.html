@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Her Hair</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <img src="assets/images/chibi2.svg" class="chibi">
+  <h2>Her Hair</h2>
+  <p>Hello <span class="name" id="nm"></span>,</p>
+  <p>Your hair has more main-character energy than half the people we know. Silky, messy, cute—always a vibe.</p>
+  <a href='page3.html'><button>Next ➜</button></a>
+  
+</div>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("nm").innerText = localStorage.getItem("hername") || "Friend";
+</script>
+</body>
+</html>

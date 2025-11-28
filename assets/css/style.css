@@ -1,0 +1,67 @@
+
+body{
+  font-family:'Comic Sans MS',system-ui,sans-serif;
+  background:#ffeaf6;
+  margin:0;
+  text-align:center;
+}
+.container{
+  max-width:480px;
+  margin:20px auto;
+  background:#fff;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.15);
+  position:relative;
+  overflow:hidden;
+}
+h1,h2{color:#ff69b4;margin:4px 0;}
+img.chibi{
+  width:150px;
+  animation:bounce 2s infinite ease-in-out;
+}
+button{
+  padding:10px 18px;
+  border:none;
+  background:#ff9acb;
+  color:#fff;
+  border-radius:12px;
+  font-size:16px;
+  margin-top:10px;
+}
+button.secondary{
+  background:#ffe0f4;
+  color:#b64e8a;
+}
+.name{color:#ff69b4;font-weight:bold;}
+p{color:#6b4b55;font-size:14px;line-height:1.5;}
+input{
+  width:80%;
+  padding:9px;
+  border-radius:12px;
+  border:2px solid #ff9acb;
+  font-size:15px;
+}
+.small{font-size:12px;color:#9b7485;margin-top:6px;}
+@keyframes bounce{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0);}
+}
+.sparkle{
+  position:absolute;
+  width:28px;
+  opacity:0.7;
+  animation:floatUp 7s linear infinite;
+}
+@keyframes floatUp{
+  0%{transform:translateY(40px);}
+  100%{transform:translateY(-260px);}
+}
+.heart-pop{
+  position:fixed;
+  width:24px;
+  transition:all 0.8s ease-out;
+  pointer-events:none;
+  z-index:30;
+}

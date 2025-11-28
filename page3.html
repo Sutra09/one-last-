@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Her Eyes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <img src="assets/images/chibi3.svg" class="chibi">
+  <h2>Her Eyes</h2>
+  <p>Hello <span class="name" id="nm"></span>,</p>
+  <p>Your eyes sparkle when you laugh and soften when you care. They tell stories even before you speak.</p>
+  <a href='page4.html'><button>Next ➜</button></a>
+  
+</div>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("nm").innerText = localStorage.getItem("hername") || "Friend";
+</script>
+</body>
+</html>

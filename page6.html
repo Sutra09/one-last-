@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Thank You</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="container">
+  <img src="assets/images/chibi6.svg" class="chibi">
+  <h2>Thank You</h2>
+  <p>Hello <span class="name" id="nm"></span>,</p>
+  <p>Thank you for being my best friend, my chaos partner and my safe place. You're seriously one of the best humans I know.</p>
+  
+  
+<br>
+<a href="contract_funny.html"><button>Funny Best-Friend Contract 🤝</button></a>
+<br>
+<a href="contract_romantic.html"><button class="secondary">Soft Best-Friend Contract 💛</button></a>
+<p class="small">✨ Psst... Tap anywhere on this page 3 times to unlock a secret.</p>
+<script>
+let tapCount=0;
+document.querySelector(".container").addEventListener("click",()=>{
+  tapCount++;
+  if(tapCount===3){
+    window.location.href="secret.html";
+  }
+});
+</script>
+
+</div>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById("nm").innerText = localStorage.getItem("hername") || "Friend";
+</script>
+</body>
+</html>
